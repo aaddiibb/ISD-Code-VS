@@ -1,1 +1,1 @@
-Application Theme: Default
+Application Theme: Dark theme from conflict branch
