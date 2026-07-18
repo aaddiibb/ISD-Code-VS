@@ -1,1 +1,1 @@
-Application Theme: Default
+Application Theme: Light theme from main branch
