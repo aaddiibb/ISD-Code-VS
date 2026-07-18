@@ -1,1 +1,1 @@
-Application Theme: Light theme from main branch
+Application Theme: Light and dark themes are both supported
